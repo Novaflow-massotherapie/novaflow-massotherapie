@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prendre rendez-vous en ligne | Nova Flow Massothérapie</title>
+<meta name="description" content="Réservez votre massage en ligne à Saint-Sulpice-la-Pointe : drainage lymphatique, massage sportif, pierres chaudes, massage personnalisé. Léa Serrano, Nova Flow.">
+<link rel="canonical" href="https://www.novaflow-massotherapie.fr/rendez-vous.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --vert:#2C3B2D; --or:#C9A84C; --creme:#F5F0E8; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:'Montserrat',sans-serif; background:var(--creme); color:var(--vert); line-height:1.7; }
+  header { background:var(--vert); padding:1rem 1.5rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+  header a { color:var(--or); text-decoration:none; font-size:12px; letter-spacing:2px; text-transform:uppercase; }
+  main { max-width:900px; margin:0 auto; padding:3rem 1.25rem 4rem; }
+  h1 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,6vw,46px); margin:0 0 0.5rem; line-height:1.15; }
+  .intro { font-size:15px; margin:0 0 2rem; color:#4a5a4b; }
+  .phone { margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid rgba(201,168,76,0.5); font-size:14px; }
+  .phone a { color:var(--vert); font-weight:600; }
+  footer { text-align:center; padding:1.5rem; font-size:12px; color:#6b7a6c; }
+  footer a { color:#6b7a6c; }
+  a:focus-visible { outline:2px solid var(--or); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <a href="index.html">&larr; Retour au site</a>
+  <a href="tel:0759946251">07 59 94 62 51</a>
+</header>
+<main>
+  <h1>Prendre rendez-vous en ligne</h1>
+  <p class="intro">Choisissez votre soin et votre créneau. Cabinet 24, Pôle Santé Henri Arnault, 3 rue Marie Curie, Saint-Sulpice-la-Pointe.</p>
+
+  <div id="planity-container"></div>
+  <script>
+    var container = document.getElementById('planity-container');
+    window.planity = {
+        key: '-P2bynq5Aom_svrAMMPi',
+        primaryColor: '#2C3B2D',
+        container: container
+    };
+  </script>
+  <script src="https://d2skjte8udjqxw.cloudfront.net/widget/production/2/polyfills.latest.js"></script>
+  <script src="https://d2skjte8udjqxw.cloudfront.net/widget/production/2/app.latest.js"></script>
+  <noscript><p>Le module de réservation demande JavaScript. Vous pouvez aussi m'appeler au <a href="tel:0759946251">07 59 94 62 51</a>.</p></noscript>
+
+  <p class="phone">Une question avant de réserver ? Appelez-moi au <a href="tel:0759946251">07 59 94 62 51</a>.</p>
+</main>
+<footer><a href="mentions-legales.html">Mentions légales &amp; confidentialité</a></footer>
+</body>
+</html>
